@@ -1,3 +1,7 @@
 # Conceptos
 
 * **Enterprise architecture:**  es el conjunto de elementos organizacionales (objetivos estratégicos, departamentos, procesos, tecnología, personal, etc.) que describen a la empresa y se relacionan entre sí garantizando la alineación desde los niveles más altos (estratégicos) hasta los más bajos (operativos), con el fin de optimizar la generación de productos y servicios que conforman la propuesta de valor entregada a los clientes. *Fuente:* [Wikipedia](https://es.wikipedia.org/wiki/Arquitectura_de_la_empresa)
+
+* **JVM:** Una máquina virtual Java (en inglés Java Virtual Machine, JVM) es una máquina virtual de proceso nativo, es decir, ejecutable en una plataforma específica, capaz de interpretar y ejecutar instrucciones expresadas en un código binario especial (el bytecode Java), el cual es generado por el compilador del lenguaje Java. *Fuente:* [Wikipedia](https://es.wikipedia.org/wiki/Máquina_virtual_Java)
+
+* **Java SE:** Java Platform, Standard Edition o Java SE, es una colección de APIs del lenguaje de programación Java útiles para muchos programas de la Plataforma Java. La Plataforma Java 2, Enterprise Edition incluye todas las clases en el Java SE, además de algunas de las cuales son útiles para programas que se ejecutan en servidores sobre workstations. *Fuente:* [Wikipedia](https://es.wikipedia.org/wiki/Java_SE)
